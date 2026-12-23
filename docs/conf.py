@@ -50,7 +50,7 @@ def copy_theme_assets(app):
     if src_css.exists():
         shutil.copy2(src_css, dest_css)
 
-REPO_URL = "https://onelsoncarvalho.github.io/amazonasdatahubpy"
+REPO_URL = "https://amazonasdatahub.github.io/amazonasdatahubpy"
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.

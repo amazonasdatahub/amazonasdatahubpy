@@ -16,16 +16,16 @@ following languages/Documentação das versões em Python e R estão
 disponíveis nos seguintes idiomas:
 
 - [English
-  documentation](https://onelsoncarvalho.github.io/amazonasdatahubsite/en/)
+  documentation](https://amazonasdatahub.github.io/amazonasdatahubsite/en/)
 - [🇧🇷 Documentação em Português
-  (BR)](https://onelsoncarvalho.github.io/amazonasdatahubsite/)
+  (BR)](https://amazonasdatahub.github.io/amazonasdatahubsite/)
 
 Python only documentation:
 
 - [English documentation for Python
-  version](https://onelsoncarvalho.github.io/amazonasdatahubpy/en/)
+  version](https://amazonasdatahub.github.io/amazonasdatahubpy/en/)
 - [🇧🇷 Documentação em Português (BR) para versão do
-  Python](https://onelsoncarvalho.github.io/amazonasdatahubpy/br/)
+  Python](https://amazonasdatahub.github.io/amazonasdatahubpy/br/)
 
 ## Overview
 
@@ -190,5 +190,5 @@ Interested in contributing? Check out the contributing guidelines. Please note t
 
 - CARVALHO, Nelson Geraldo Aquino de; NASCIMENTO, Leonardo Brandão
   Freitas do. **amazonasdatahub**. 2026.
-  <https://onelsoncarvalho.github.io/amazonasdatahubpy>.
+  <https://amazonasdatahub.github.io/amazonasdatahubpy>.
 

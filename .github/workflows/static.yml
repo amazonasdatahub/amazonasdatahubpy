@@ -60,9 +60,10 @@ jobs:
           git config user.name "docs-bot"
           git config user.email "docs-bot@users.noreply.github.com"
           git add docs/locales
+          git status --short
           if ! git diff --staged --quiet; then
             git commit -m "chore(i18n): update translations"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push origin HEAD:main
           fi
 

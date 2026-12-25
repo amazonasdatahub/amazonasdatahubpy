@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: amazonasdatahub\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-01 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 06:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: pt_BR <LL@li.org>\n"
@@ -29,8 +29,12 @@ msgid "amazonasdatahub"
 msgstr "amazonasdatahub"
 
 #: ../../../README.md:4
-msgid "![amazonasdatahub logo](assets/figures/logo_amazonasdatahub_small.png)"
+msgid ""
+"![amazonasdatahub "
+"logo](https://raw.githubusercontent.com/amazonasdatahub/amazonasdatahubpy/main/assets/figures/logo_amazonasdatahub_small.png)"
 msgstr ""
+"![amazonasdatahub "
+"logotipo](https://raw.githubusercontent.com/amazonasdatahub/amazonasdatahubpy/main/assets/figures/logo_amazonasdatahub_small.png)"
 
 #: ../../../README.md:4
 msgid "amazonasdatahub logo"
@@ -90,10 +94,10 @@ msgstr ""
 #: ../../../README.md:28
 msgid ""
 "[🇧🇷 Documentação em Português (BR) para versão do "
-"Python](https://amazonasdatahub.io/amazonasdatahubpy/br/)"
+"Python](https://amazonasdatahub.github.io/amazonasdatahubpy/br/)"
 msgstr ""
-"[🇧🇷 Documentação em português (BR) para a versão do "
-"Python](https://amazonasdatahub.github.io/amazonasdatahubpy/br/)]"
+"[🇧🇷 Documentação em português (Brasil) para a versão do "
+"Python]](https://amazonasdatahub.github.io/amazonasdatahubpy/br/)"
 
 #: ../../../README.md:31
 msgid "Overview"
@@ -261,36 +265,36 @@ msgstr ""
 "instaladas no seu computador ou ambiente de desenvolvimento:"
 
 #: ../../../README.md:53
-msgid "Python 3.14.3"
-msgstr "Python 3.14.3"
+msgid "Python >= 3.14.3"
+msgstr "Python >= 3.14.3"
 
 #: ../../../README.md:54
 msgid "`pip` (package manager)"
 msgstr "`pip` (gerenciador de pacotes)"
 
-#: ../../../README.md:55
-msgid "Git"
-msgstr "Git"
+#: ../../../README.md:56
+msgid "You can install the published release with:"
+msgstr "Você pode instalar a versão publicada usando:"
 
-#: ../../../README.md:57
+#: ../../../README.md:62
 msgid ""
-"You can install the development version of `amazonasdatahub` using `git "
+"Or you can install the development version of `amazonasdatahub` using `git "
 "clone` to clone the remote repository into your local environment and `pip` "
 "to install it:"
 msgstr ""
-"Você pode instalar a versão de desenvolvimento do  usando`amazonasdatahub`  "
-"`git clone`para clonar o repositório remoto em seu ambiente local e  "
-"`pip`para instalá-la:"
+"Ou você pode instalar a versão de desenvolvimento do `amazonasdatahub` "
+"usando `git clone` para clonar o repositório remoto em seu ambiente local e "
+"`pip` para instalá-la:"
 
-#: ../../../README.md:67
+#: ../../../README.md:72
 msgid "Usage and Examples"
 msgstr "Uso e exemplos"
 
-#: ../../../README.md:69
+#: ../../../README.md:74
 msgid "Loading `amazonasdatahub`"
 msgstr "Carregando `amazonasdatahub`"
 
-#: ../../../README.md:71
+#: ../../../README.md:76
 msgid ""
 "Use `import` and `from` to require the functions from `datasets` module of "
 "`amazonasdatahub`:"
@@ -298,7 +302,7 @@ msgstr ""
 "Use  e`import`  `from`para importar as funções do módulo`datasets`  de "
 "`amazonasdatahub`:"
 
-#: ../../../README.md:77
+#: ../../../README.md:82
 msgid ""
 "The dataset name should be provided as argument of `get_dataset(dataset: "
 "str)` function."
@@ -306,11 +310,11 @@ msgstr ""
 "O nome do conjunto de dados deve ser fornecido como argumento da "
 "função`get_dataset(dataset: str)`."
 
-#: ../../../README.md:85
+#: ../../../README.md:90
 msgid "Get dataset documentation"
 msgstr "Obter a documentação do conjunto de dados"
 
-#: ../../../README.md:87
+#: ../../../README.md:92
 msgid ""
 "Each dataset has its own documentation to provide the user information about"
 " the dataset variables."
@@ -318,11 +322,11 @@ msgstr ""
 "Cada conjunto de dados possui sua própria documentação para fornecer ao "
 "usuário informações sobre as variáveis do conjunto de dados."
 
-#: ../../../README.md:89
+#: ../../../README.md:94
 msgid "Use `import` and `from` to require the functions from `docs` module:"
 msgstr "Use  e`import`  `from`para importar as funções do módulo`docs` :"
 
-#: ../../../README.md:95
+#: ../../../README.md:100
 msgid ""
 "The dataset name should be provided as argument of `get_docs(dataset: str)` "
 "function."
@@ -330,11 +334,11 @@ msgstr ""
 "O nome do conjunto de dados deve ser fornecido como argumento da "
 "função`get_docs(dataset: str)`."
 
-#: ../../../README.md:173
+#: ../../../README.md:178
 msgid "Contributing"
 msgstr "Contribuir"
 
-#: ../../../README.md:175
+#: ../../../README.md:180
 msgid ""
 "Interested in contributing? Check out the contributing guidelines. Please "
 "note that this project is released with a Code of Conduct. By contributing "
@@ -344,11 +348,11 @@ msgstr ""
 "Observe que este projeto é divulgado com um Código de Conduta. Ao contribuir"
 " para este projeto, você concorda em respeitar seus termos."
 
-#: ../../../README.md:177
+#: ../../../README.md:182
 msgid "License"
 msgstr "Licença"
 
-#: ../../../README.md:179
+#: ../../../README.md:184
 msgid ""
 "`amazonasdatahub` was created by Nelson Geraldo Aquino de Carvalho. It is "
 "licensed under the terms of the MIT license."
@@ -356,16 +360,22 @@ msgstr ""
 "`amazonasdatahub` foi criado por Nelson Geraldo Aquino de Carvalho. Está "
 "licenciado nos termos da licença MIT."
 
-#: ../../../README.md:185
+#: ../../../README.md:190
 msgid "Citation"
 msgstr "Referência"
 
-#: ../../../README.md:187
+#: ../../../README.md:192
 msgid ""
 "CARVALHO, Nelson Geraldo Aquino de; NASCIMENTO, Leonardo Brandão Freitas do."
 " **amazonasdatahub**. 2026. "
-"<https://amazonasdatahub.io/amazonasdatahubpy>."
+"<https://amazonasdatahub.github.io/amazonasdatahubpy>."
 msgstr ""
 "CARVALHO, Nelson Geraldo Aquino de; NASCIMENTO, Leonardo Brandão Freitas do."
 " amazonasdatahub****. 2026. "
 "<https://amazonasdatahub.github.io/amazonasdatahubpy>."
+
+#~ msgid "![amazonasdatahub logo](assets/figures/logo_amazonasdatahub_small.png)"
+#~ msgstr ""
+
+#~ msgid "Git"
+#~ msgstr "Git"

@@ -1,6 +1,6 @@
 # amazonasdatahub
 
-![amazonasdatahub logo](https://raw.githubusercontent.com/onelsoncarvalho/amazonasdatahubpy/main/assets/figures/logo_amazonasdatahub_small.png)
+![amazonasdatahub logo](https://raw.githubusercontent.com/amazonasdatahub/amazonasdatahubpy/main/assets/figures/logo_amazonasdatahub_small.png)
 <!-- badges: start -->
 
 <!-- badges: end -->
@@ -61,7 +61,7 @@ pip install amazonasdatahub
 Or you can install the development version of `amazonasdatahub` using `git clone` to clone the remote repository into your local environment and `pip` to install it:
 ``` 
 # cloning
-git clone https://github.com/onelsoncarvalho/amazonasdatahubpy amazonasdatahub
+git clone https://github.com/amazonasdatahub/amazonasdatahubpy amazonasdatahub
 cd amazonasdatahub
 
 # installing

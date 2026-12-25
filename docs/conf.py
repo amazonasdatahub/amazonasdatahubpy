@@ -87,7 +87,7 @@ html_theme_options = {
         "nav_socials": [
         {
             "name": "GitHub",
-            "url": "https://github.com/onelsoncarvalho/amazonasdatahubpy",
+            "url": "https://github.com/amazonasdatahub/amazonasdatahubpy",
             "icon": "simple-icons:github"
         }
     ],

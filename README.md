@@ -16,9 +16,9 @@ following languages/Documentação das versões em Python e R estão
 disponíveis nos seguintes idiomas:
 
 - [English
-  documentation](https://amazonasdatahub.github.io/amazonasdatahubsite/en/)
+  documentation](https://amazonasdatahub.github.io/en/)
 - [🇧🇷 Documentação em Português
-  (BR)](https://amazonasdatahub.github.io/amazonasdatahubsite/)
+  (BR)](https://amazonasdatahub.github.io/)
 
 Python only documentation:
 

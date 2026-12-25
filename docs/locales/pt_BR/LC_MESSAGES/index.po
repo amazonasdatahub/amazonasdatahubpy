@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: amazonasdatahub\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 06:33+0000\n"
+"POT-Creation-Date: 2026-12-25 06:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: pt_BR <LL@li.org>\n"
@@ -64,20 +64,14 @@ msgstr ""
 "seguintes idiomas:"
 
 #: ../../../README.md:19
-msgid ""
-"[English "
-"documentation](https://amazonasdatahub.github.io/amazonasdatahubsite/en/)"
-msgstr ""
-"[Documentação](https://amazonasdatahub.github.io/amazonasdatahubsite/en/) em"
-" inglês]"
+msgid "[English documentation](https://amazonasdatahub.github.io/en/)"
+msgstr "[Documentação em inglês]](https://amazonasdatahub.github.io/en/)"
 
 #: ../../../README.md:21
 msgid ""
-"[🇧🇷 Documentação em Português "
-"(BR)](https://amazonasdatahub.github.io/amazonasdatahubsite/)"
+"[🇧🇷 Documentação em Português (BR)](https://amazonasdatahub.github.io/)"
 msgstr ""
-"[🇧🇷 Documentação em português "
-"(BR)](https://amazonasdatahub.github.io/amazonasdatahubsite/)"
+"[🇧🇷 Documentação em português (BR)](https://amazonasdatahub.github.io/)"
 
 #: ../../../README.md:24
 msgid "Python only documentation:"
